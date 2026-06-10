@@ -1,3 +1,11 @@
 <Solution>
-  <Project Path="OlClass/OlClass.csproj" />
+  <Folder Name="/FirstWeek/">
+    <Project Path="FirstWeek/FirstWeek.csproj" />
+  </Folder>
+  <Folder Name="/FourWeek/">
+    <Project Path="FourWeek/FourWeek.csproj" Id="f14196e5-9450-447b-822d-d3e059ec0113" />
+  </Folder>
+  <Folder Name="/SecondWeek/">
+    <Project Path="SecHomework/SecHomework.csproj" Id="5e98c0dd-eaa2-4679-a8b6-27d2eaffbc8b" />
+  </Folder>
 </Solution>
